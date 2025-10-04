@@ -1,0 +1,27 @@
+ <!-- <html>
+      <head>    
+        <style>
+          body {
+            background-color: lightgreen;
+           
+          }
+        </style>
+      </head>
+      <body>
+        <h2>linked connected </h2>
+       
+      </body>
+    </html>
+
+
+   xmlns:xsl → defines a prefix (xsl)
+   "http://www.w3.org/1999/XSL/Transform" → tells the XML processor (browser, VS Code, or XSLT engine)
+
+
+  
+  
+  xsl:for-each:
+   <!-- Loop starts: this will run for each <student> element inside <students> -->
+ 
+ xsl:apply-templates:
+This line tells XSLT to apply the template rules for each <student> element -->
