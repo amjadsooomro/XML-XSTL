@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- Root element with namespace -->
+<school:students xmlns:school="http://example.com/school">
+  <school:student>
+    <school.roll>1</school.roll>
+    <school:name>Ali</school:name>
+    <school:course>XML</school:course>
+  </school:student>
+
+  <school:student>
+    <school:roll>2</school:roll>
+    <school:name>Sara</school:name>
+    <school:course>XSLT</school:course>
+  </school:student>
+</school:students>

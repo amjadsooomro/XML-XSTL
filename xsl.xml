@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="xsl.xsl"?>
+<students>
+  <student>
+    <test>1</test>
+    <name>std-1</name>
+     <course>php</course>
+     <fees>34443</fees>
+  </student>
+  <student>
+    <test>2</test>
+    <name>std-2</name>
+    <course>php</course>
+        <fees>34443</fees>
+  </student>
+</students>

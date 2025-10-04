@@ -1,18 +1,6 @@
- <!-- <html>
-      <head>    
-        <style>
-          body {
-            background-color: lightgreen;
-           
-          }
-        </style>
-      </head>
-      <body>
-        <h2>linked connected </h2>
-       
-      </body>
-    </html>
 
+
+<?xml-stylesheet type="text/xsl" href="test.xsl"?>
 
    xmlns:xsl → defines a prefix (xsl)
    "http://www.w3.org/1999/XSL/Transform" → tells the XML processor (browser, VS Code, or XSLT engine)
